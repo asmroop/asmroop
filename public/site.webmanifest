@@ -1,0 +1,23 @@
+{
+  "name": "ASMROOP Beauty & Makeover Studio",
+  "short_name": "ASMROOP",
+  "description": "ASMROOP Beauty & Makeover Studio - Salon, Beauty Parlour and Franchise Brand.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0A0F1E",
+  "theme_color": "#E8743B",
+  "icons": [
+    {
+      "src": "/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
