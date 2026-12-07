@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://asmroop.in/sitemap.xml
+Sitemap: https://asmroop.in/public/sitemap.xml
